@@ -54,6 +54,13 @@ It is estimated that all of the goals of this phase of development will be compl
 
 ### 3.3. Screen Shots
 
+Database Design (6/07/18)
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/Screen%20Shot%202018-07-06%20at%203.29.15%20pm.png?raw=true)
+
+Journey Planner (6/07/18)
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/Journey%20Planner%20(1).PNG?raw=true)
+
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/Journey%20Planner%20(2).PNG?raw=true)
 
 ## 4. Meeting Summaries
 
