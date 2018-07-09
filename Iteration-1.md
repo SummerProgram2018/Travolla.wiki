@@ -67,7 +67,8 @@ Journey Planner (6/07/18)
 | **Date** | **Notes** |
 | --- | --- |
 | 5/07/18 | -Henry: Preliminary development of OJP completed, undergoing further refinement -Léa: Completed various logo designs for the company and the Travolla product, completed the landing page of the website -Ed &amp; Ada: Started the design and implementation of the database -Erik: Started generating the documentation -Jason: Started researching the implementation of the heat map -The team voted on a logo for the company and for the Travolla product
-| 6/07/18 |-Henry: Rewritten OJP backend to make more clear and enable further adaptation in the future -Léa: Refinements of landing page and development of login and signup forms -ED &amp; Ada: Further implementation and refinement of database. Hosted database on server -Erik: Completed documentation -Jason: Implemented basic heat map features, looking into finding current location|
+| 6/07/18 |-Henry: Rewritten OJP backend to make more clear and enable further adaptation in the future -Léa: Refinements of landing page and development of login and signup forms -ED &amp; Ada: Further implementation and refinement of database. Hosted database on server -Erik: Completed documentation -Jason: Implemented basic heat map features, looking into finding current location
+| 9/07/18 |-Henry: Continued development of OJP backend. Will be working on linking to database. Considered a number of options for secure linking: Node.js, AJAX -Léa: Successfully linked sign-up forms to database. Completed logout procedure -ED: Further implementation and refinement of database -Ada: Populated database with attraction contents -Erik: Finalised additional diagrams and descriptions in documentation. Converted documentation to markdown and uploaded to GitHub wiki. Added images to wiki -Jason: Implemented advanced map features such as finding current location. Working on calculating travel time and refining map features |
 
 ## 5. Retrospective
 
