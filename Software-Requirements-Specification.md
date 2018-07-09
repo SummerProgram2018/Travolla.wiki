@@ -71,7 +71,7 @@ Travolla is a service that makes holidaying more accessible. Using a website (an
 
 ### 3.3. Use Case 1
 
-
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/Screen%20Shot%202018-07-06%20at%202.00.45%20pm.png?raw=true)
 
 **Description:** This diagram describes the process of a traveller accessing Travolla to view the heat map to get realtime activity information. As before, the user is given the option to login or sign up to the service from the landing page. The user can then directly view the heat map from the menubar.
 
