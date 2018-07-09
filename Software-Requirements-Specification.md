@@ -156,3 +156,53 @@ For the development of Travolla, knowledge of the following tools and languages 
 The end-user requires basic computer literacy, such as accessing websites and using mobile applications.
 
 ## 6. User Interface Prototype
+
+Landing Page
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/DSC_0184.JPG?raw=true)
+
+Landing Page With Login Fields:
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/DSC_0182.JPG?raw=true)
+
+Landing Page - About Travolla:
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/DSC_0183.JPG?raw=true)
+
+Sign-up Personal Details:
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/DSC_0176.JPG?raw=true)
+
+Sign-up Personal Preferences:
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/DSC_0175.JPG?raw=true)
+
+My Destinations Page:
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/DSC_0177.JPG?raw=true)
+
+My Destinations Page With Past Trips:
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/DSC_0185.JPG?raw=true)
+
+New Holiday Page:
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/DSC_0178.JPG?raw=true)
+
+Activity Selection - Heat Map:
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/DSC_0179.JPG?raw=true)
+
+Activity Selection - Recommendations:
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/DSC_0180.JPG?raw=true)
+
+OJP-Generated Timetable and Cost Information:
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/DSC_0181.JPG?raw=true)
+
+Guide Matching Page - Traveller's Perspective:
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/DSC_0188.JPG?raw=true)
+
+Guide Matching Page - Guide's Perspective:
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/DSC_0187.JPG?raw=true)
+
+Guide Rating Pop-Up:
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/DSC_0186.JPG?raw=true)
+
+Invoice Summary:
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/DSC_0189.JPG?raw=true)
+
+Direct Heat Map Page:
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/DSC_0190.JPG?raw=true)
+
+
