@@ -77,7 +77,7 @@ Travolla is a service that makes holidaying more accessible. Using a website (an
 
 ### 3.4. Use Case 2
 
- 
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/Screen_Shot_2018-07-06_at_2.01.09_pm.png?raw=true)
 
 **Description:** This diagram details the process for a local tour guide to find and accept available jobs. As before, the user is given the option to login or signup from the landing page. They are then able to view a list of potential jobs, and given the option to accept or decline them. It was logical to make this the first page accessed when signing in, as it promotes more frequent reviewing of matches. This makes the whole matching system more efficient. Additionally, the local guide has the option to view the heat map from the menubar at any time. This allows them to view popular activities ahead of planned tours.
 
