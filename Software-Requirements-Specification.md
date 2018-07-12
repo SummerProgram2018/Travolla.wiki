@@ -155,6 +155,12 @@ For the development of Travolla, knowledge of the following tools and languages 
 
 The end-user requires basic computer literacy, such as accessing websites and using mobile applications.
 
+Further requirements of the Travolla platform are as follows:
+- The ability for multiple users to be using the platform simultaneously
+- All user information must be secure, with passwords hashed
+- The ability for users to access the platform from any location with an internet connection
+- Ensuring that all users are as safe as possible, and that no users are subjected to mistreatment as a result of using the platform
+
 ## 6. User Interface Prototype
 
 Landing Page
@@ -204,5 +210,4 @@ Invoice Summary:
 
 Direct Heat Map Page:
 ![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/DSC_0190.JPG?raw=true)
-
 
