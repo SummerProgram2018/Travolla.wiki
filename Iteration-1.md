@@ -66,6 +66,33 @@ Journey Planner (6/07/18)
 Guide Matching System Design - Guide's Perspective (12/07/18)
 ![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/mmexport1531359148731.jpg?raw=true)
 
+Landing Page Content (12/07/18)
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/image.png?raw=true)
+
+About Page with Formatting Issues
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/image-2.png?raw=true)
+
+About Page Developer Section with Formatting Issues
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/image-3.png?raw=true)
+
+My Destinations Page Without Complete Content
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/image-4.png?raw=true)
+
+Heat Map Embedded in Website
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/image-5.png?raw=true)
+
+Journey Planner Styled to Match Website
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/image-6.png?raw=true)
+
+Journey Planner With Activity Descriptions
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/image-7.png?raw=true)
+
+Journey Planner Timetable Output
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/image-8.png?raw=true)
+
+Receipt for Trip Purchase
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/image-9.png?raw=true)
+
 ## 4. Meeting Summaries
 
 | **Date** | **Notes** |
