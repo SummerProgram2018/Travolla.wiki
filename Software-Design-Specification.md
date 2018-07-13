@@ -14,7 +14,9 @@ This document outlines the design-specific factors of the Travolla software. It 
 
 **Description:** It is intended that the user will be able to access the Travolla platform from both mobile devices, as well as personal computers. Both of these devices will run the Travolla software, which connects to a backend server via the internet. The server hosts all of the data for users and activities on a virtual machine.
 
-### CRC Cards and Class Diagrams
+### Class/Site Diagram
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/Screen%20Shot%202018-07-13%20at%2010.58.46%20am.png?raw=true)
+**Description:** This diagram shows the structure of the website, and the instance variables and pseudo-methods associated with each page.
 
 ### Behaviour: Sequence Diagram
 ![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/Screen%20Shot%202018-07-12%20at%2011.44.18%20pm.png?raw=true)
