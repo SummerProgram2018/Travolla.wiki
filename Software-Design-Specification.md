@@ -16,7 +16,10 @@ This document outlines the design-specific factors of the Travolla software. It 
 
 ### CRC Cards and Class Diagrams
 
-### Behaviour: Sequence and State Diagrams
+### Behaviour: Sequence Diagram
+![](https://github.com/SummerProgram2018/Travolla/blob/master/documentation/Screen%20Shot%202018-07-12%20at%2011.44.18%20pm.png?raw=true)
+
+**Description:** This diagram shows the sequence of events, and the lifetime of those events, for a traveller to plan a holiday and book a guide.
 
 ### Persistence
 
