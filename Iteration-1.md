@@ -115,6 +115,11 @@ At the end of the first management cycle (Friday 6/07/18), the team reflected on
 | --- | --- | --- |
 |-Seeing everybody everyday and working in the same place makes progress faster -Division of jobs based on each member&#39;s skillset, but also taking an interest in every member&#39;s jobs to spread knowledge | -Github synchronisation problems due to VPN | -Disconnecting from VPN whenever pushing to Github -Organising more time to work collaboratively|
 
+**13/07/18:**
+| **Keep** | **Problems** | **Try** |
+| --- | --- | --- |
+|-Seeing everybody everyday and working in the same place makes progress faster -Division of jobs based on each member&#39;s skillset, but also taking an interest in every member&#39;s jobs to spread knowledge | -Merge conflicts on Github -Differences in design of certain pages| -Since we are in a small group, we found that messaging the group chat when someone is going to work on a document so that only one person is working on a document at one time, was more efficient than resolving merge conflicts -Working together to ensure that one consistent design theme is followed, and adapting all pages to this theme -Organising more time to work collaboratively|
+
 
 
 
